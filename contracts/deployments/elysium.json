@@ -1,0 +1,11 @@
+{
+  "chainId": 99901,
+  "deployBlock": 17227710,
+  "owner": "0x38bcD515d9424649b1332DdE458F86cB2211C9aB",
+  "treasury": "0x38bcD515d9424649b1332DdE458F86cB2211C9aB",
+  "CallsFeeVault": "0x4fE0ED8c141Cd8988a5116944e49Ed9cb340BB58",
+  "Calls": "0xCCe3CB43e7D4f3C57c604848680b983E2b7f51E2",
+  "feeBps": 100,
+  "creatorShareBps": 5000,
+  "token": ""
+}
